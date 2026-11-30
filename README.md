@@ -143,29 +143,33 @@ referencia del diseño original.
 
 ## Índice
 
-|    N.º | Ejercicio                                                                                                                                                                                                                                         | Estado                         |
-| -----: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
-| 01EJ01 | Crear una clase `Persona` que tenga los atributos públicos nombre y apellido [...]                                                                                                                                                                | Resuelto ✅                    |
-| 01EJ02 | Crear una clase `Vehículo` que tenga atributos públicos y privados                                                                                                                                                                                | Resuelto ✅                    |
-| 01EJ03 | Crear una clase `Articulo` que tenga los atributos privados marca y modelo.                                                                                                                                                                       | Resuelto ✅                    |
-| 01EJ04 | ​Crear una clase `Cine` que tenga los atributos privados película y horario                                                                                                                                                                       | Resuelto ✅                    |
-| 01EJ05 | Ampliación del Ej04 (nota: sin \*.dio)                                                                                                                                                                                                            | Resuelto ✅                    |
-| 01EJ06 | Crear una clase `Fruta` con variables privadas color, peso, esEstacional.                                                                                                                                                                         | Resuelto ✅                    |
-| 01EJ07 | Crear una clase `Ninja` con las variables privadas arteMarcial, arma, fuerza (entero) y salto (entero).                                                                                                                                           | Resuelto ✅                    |
-| 01EJ08 | ​Crear una clase `Persona` que tenga los atributos privados:                                                                                                                                                                                      | Resuelto ✅                    |
-| 01EJ09 | Modificar el Ej 08 y extender `Persona`                                                                                                                                                                                                           | Resuelto ✅                    |
-| 01EJ10 | Continuamos modificamos el EJ 08 ahora sobre escribimos el método `presentarse(): string {}`                                                                                                                                                      | Resuelto ✅                    |
-| 01EJ11 | Continuamos con modificaciones desde el **EJ08**                                                                                                                                                                                                  | Resuelto ✅                    |
-| 01EJ12 | Continuamos con modificaciones desde el **EJ08**                                                                                                                                                                                                  | Resuelto ✅                    |
-| 01EJ13 | ​El laboratorio Kokumo Technologies está desarrollando el prototipo de un robot explorador cuyo sistema de tracción puede ser personalizado para que se adapte mejor al terreno.                                                                  | Resuelto ✅                    |
-| 01EJ14 | Una empresa de seguridad que se dedica a la vigilancia mediante el empleo de drones, ha desarrollado un sistema de montaje que permitirá que los drones puedan cargar, además de la cámara de vigilancia, una herramienta accionable a distancia. | Resuelto ✅                    |
-| 01EJ15 | La Marina del reino de Caballito quiere desarrollar un sistema que le permita gestionar su flota de navíos                                                                                                                                        | ⏳ Pendiente                   |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
-|      — | Los ejercicios se agregarán progresivamente                                                                                                                                                                                                       | ⏳ Pendiente ✅ ❌ `✅` y `❌` |
+| N.º | Ejercicio | Estado |
+| ---: | --- | --- |
+| 01EJ01 | Crear una clase `Persona` que tenga los atributos públicos nombre y apellido [...] | Resuelto ✅ |
+| 01EJ02 | Crear una clase `Vehículo` que tenga atributos públicos y privados | Resuelto ✅ |
+| 01EJ03 | Crear una clase `Articulo` que tenga los atributos privados marca y modelo. | Resuelto ✅ |
+| 01EJ04 | ​Crear una clase `Cine` que tenga los atributos privados película y horario | Resuelto ✅ |
+| 01EJ05 | Ampliación del Ej04 (nota: sin \*.dio) | Resuelto ✅ |
+| 01EJ06 | Crear una clase `Fruta` con variables privadas color, peso, esEstacional. | Resuelto ✅ |
+| 01EJ07 | Crear una clase `Ninja` con las variables privadas arteMarcial, arma, fuerza (entero) y salto (entero). | Resuelto ✅ |
+| 01EJ08 | ​Crear una clase `Persona` que tenga los atributos privados: | Resuelto ✅ |
+| 01EJ09 | Modificar el Ej 08 y extender `Persona` | Resuelto ✅ |
+| 01EJ10 | Continuamos modificamos el EJ 08 ahora sobre escribimos el método `presentarse(): string {}` | Resuelto ✅ |
+| 01EJ11 | Continuamos con modificaciones desde el **EJ08** | Resuelto ✅ |
+| 01EJ12 | Continuamos con modificaciones desde el **EJ08** | Resuelto ✅ |
+| 01EJ13 | ​El laboratorio Kokumo Technologies está desarrollando el prototipo de un robot explorador cuyo sistema de tracción puede ser personalizado para que se adapte mejor al terreno. | Resuelto ✅ |
+| 01EJ14 | Una empresa de seguridad que se dedica a la vigilancia mediante el empleo de drones, ha desarrollado un sistema de montaje que permitirá que los drones puedan cargar, además de la cámara de vigilancia, una herramienta accionable a distancia. | Resuelto ✅ |
+| 01EJ15 | Marina: modelar acorazados, destructores, barco hospital y lanchas médicas, y mostrar sus datos. | Resuelto ✅ |
+| 01EJ16 | Logística: cargar y listar elementos en autos y camionetas, respetando los tipos admitidos y las capacidades de 5 y 10 elementos. | Resuelto ✅ |
+| 01EJ17 | Analizar objetos y su contenido, clasificándolos como Simple, Contenedor, Contenido o Sambuchito. | Resuelto ✅ |
+| 01EJ18 | Inmobiliaria: dar de alta inmuebles completos, almacenarlos en memoria y mostrar sus características mediante una solución por capas. | Resuelto ✅ |
+| 01EJ19 | Mueblería: registrar artículos con costo de producción y listas de precios mayoristas y minoristas. | Resuelto ✅ |
+| 01EJ20 | Continuación de EJ19 (mueblería): validar los artículos y ajustar los precios según el límite del 30 %. | Resuelto ✅ |
+| 01EJ21 | Evaluar préstamos personales según la identidad, la edad y el sueldo bruto del solicitante. | Resuelto ✅ |
+| 01EJ22 | Normalizar Escrito, Documento y Ley al formato Document y aprobar o rechazar los documentos según sus datos. | Resuelto ✅ |
+| 01EJ23 | Adapter: unificar e imprimir las detecciones de drones y unidades terrestres de vigilancia. | Resuelto ✅ |
+| 01EJ24 | Adapter: consultar ingresos y egresos de GiraMax y Molinit mediante un contrato común. | Resuelto ✅ |
+| 01EJ25 | Continuación de EJ24: incorporar Rotativity al acceso homogéneo de ingresos y egresos mediante Adapter. | Resuelto ✅ |
+| 01EJ26 | Composite: organizar dependencias y sucursales de correo, con incorporación y promoción de sucursales. | Resuelto ✅ |
 
 ---
