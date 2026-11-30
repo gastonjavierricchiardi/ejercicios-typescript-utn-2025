@@ -116,6 +116,31 @@ Ejemplos:
 Esta estructura aún no la resuelvo
 ```
 
+## Convenciones de adaptación C# → TypeScript
+
+El UML original en C# es la referencia del modelo. La implementación TypeScript
+adapta la sintaxis y los tipos, conservando las clases, interfaces, herencia y
+relaciones del diseño.
+
+| Convención | C# | TypeScript y ejemplo real |
+| --- | --- | --- |
+| Métodos | `PascalCase`: `ObtenerIngresos()` | `camelCase`: `obtenerIngresos()` en [MolinitAdapter del EJ24](ejercicios/01EJ24_Adapter/molinitAdapter.ts) |
+| Colecciones | `List<UnidadCorreo>` | `UnidadCorreo[]` en [Dependencia del EJ26](ejercicios/01EJ26_Composite/dependencia.ts) |
+| Enteros | `int` | `number`, como `_id` en [UnidadCorreo del EJ26](ejercicios/01EJ26_Composite/unidadCorreo.ts) |
+
+Los atributos privados usan el prefijo `_`, por ejemplo
+`private _molinit: Molinit`. Cuando corresponde acceder a la información, se
+utilizan getters explícitos, como `getNombre(): string` y
+`getUnidades(): UnidadCorreo[]`; este último devuelve una copia de la colección.
+
+Por ejemplo, `MolinitAdapter` implementa `IMolinete` y conserva su referencia al
+driver `Molinit`; `Sucursal` y `Dependencia` heredan de `UnidadCorreo`. Las
+diferencias de nombres y tipos entre el diseño C# y el código TypeScript son
+parte de la adaptación, manteniendo esas relaciones y responsabilidades.
+
+Los archivos UML originales (`.dio`, `.png`) se conservan sin alteraciones como
+referencia del diseño original.
+
 ## Índice
 
 |    N.º | Ejercicio                                                                                                                                                                                                                                         | Estado                         |
